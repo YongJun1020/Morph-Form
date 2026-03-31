@@ -62,4 +62,4 @@ This runs:
 
 ### 5. Open in browser
 
-Visit `http://localhost:8000`
+Visit `http://localhost:5173`
